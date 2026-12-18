@@ -13,7 +13,7 @@ Can demographic and lifestyle factors (age, sex, BMI, number of children, smokin
 - Interpret results and document limitations.
 
 ## Dataset
-- **File:** `insurance.csv` (root project folder). Also `archive (20).zip`.
+- **File:** `insurance.csv` (local project folder; not committed to GitHub).
 - **Size:** 1,338 rows × 7 columns.
 - **Columns:** `age`, `sex`, `bmi`, `children`, `smoker`, `region`, `charges` (target).
 - **Source (as noted in project materials):** Kaggle / "Medical Cost Personal Datasets" (mirichoi0218). Verify license/terms before redistribution.
@@ -35,9 +35,7 @@ Can demographic and lifestyle factors (age, sex, BMI, number of children, smokin
 *Results are from `portfolio/notebooks/insurance_cost_prediction.executed.ipynb` / `portfolio/reports/model_metrics.csv`.*
 
 ## Repository structure
-- `insurance.csv` - original dataset
-- `archive (20).zip` - original zip
-- `Dataset.docx`, `Predicting Medical Insurance Costs using Machine Learning.docx`, `Review.docx` - original academic materials
+- Local/original source materials are kept locally (not published to GitHub).
 - `portfolio/` - added portfolio package
   - `README.md`
   - `requirements.txt`

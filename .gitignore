@@ -15,12 +15,18 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Large/local data (do not commit raw large datasets)
-creditcard_2023.csv
-archive (21)/creditcard_2023.csv
+# Local/original materials (kept locally, not published)
+archive*/
 *.zip
 *.7z
-
-# Temp
-~$*
+*.docx
 *.tmp
+~$*
+Pavan bro.txt
+notes.docx
+https.docx
+creditcard_2023.csv
+insurance.csv
+
+# Local meta
+.portfolio_meta.json
