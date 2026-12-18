@@ -1,35 +1,42 @@
 # Medical Insurance Cost Prediction
 
-Regression models predicting medical insurance charges from demographic/lifestyle factors (Random Forest best R² ~0.86).
+**Gopi Bellamkonda** · Academic data science portfolio project
 
-## Problem
-Predict individual medical insurance charges from demographic and lifestyle factors and identify key cost drivers.
+Regression models predicting medical insurance charges from demographic and lifestyle factors.
+
+## Overview
+
+This project performs EDA and preprocessing on the medical cost dataset, compares baseline and regression models, and identifies the strongest predictor via a Random Forest feature-importance plot.
 
 ## Approach
-Performed EDA and preprocessing (one-hot encoding), trained Baseline/Linear/Ridge/Random Forest regressors, and evaluated with MAE/RMSE/R² plus residual/actual-vs-predicted plots.
 
-## Results (from executed run)
-| model | MAE | RMSE | R2 |
-| --- | --- | --- | --- |
+- Encoded categorical features and explored relationships with insurance charges.
+- Compared mean, Linear Regression, Ridge Regression, and Random Forest regressors.
+- Evaluated MAE, RMSE, R², residuals, and actual-versus-predicted plots.
+
+## Key results
+
+| Model | MAE | RMSE | R² |
+|---|---|---|---|
 | Random Forest | 2560.2267 | 4601.8182 | 0.8636 |
 | Linear Regression | 4181.1945 | 5796.2847 | 0.7836 |
 | Ridge Regression | 4193.5853 | 5800.4342 | 0.7833 |
 | Baseline (mean) | 9593.3385 | 12465.6104 | -0.0009 |
 
-> Metrics are from the executed notebook run saved in `portfolio/reports/model_metrics.csv`. See the executed notebook for full outputs.
+Metrics are reproduced from `portfolio/reports/model_metrics.csv`; full outputs are in the executed notebook.
 
-## Repository structure
-- `portfolio/` — reproducible project package
-  - `notebooks/insurance_cost_prediction.ipynb` — source notebook
-  - `notebooks/insurance_cost_prediction.executed.ipynb` — executed notebook with outputs
-  - `reports/` — metrics, summaries, and figures
-  - `docs/` — methodology, results, limitations, references, data dictionary
-  - `README.md` — detailed portfolio documentation
-  - `CONTRIBUTION_STATEMENT.md` — authorship statement
-- `README.md` — this file
-- `LICENSE` — MIT license
+## Repository layout
 
-## How to run
+- `README.md` — project overview and reproduction steps
+- `.gitignore` — excludes local raw data, notes, and generated files
+- `portfolio/` — complete reproducible project package
+  - `notebooks/` — source and executed notebooks
+  - `docs/` — methodology, results, limitations, and references
+  - `reports/` — metrics, figures, and run summary
+  - `requirements.txt` — pinned analysis dependencies
+
+## Reproduce
+
 ```bash
 pip install -r portfolio/requirements.txt
 cd portfolio/notebooks
@@ -37,11 +44,13 @@ jupyter nbconvert --to notebook --execute insurance_cost_prediction.ipynb --outp
 ```
 
 ## Data
-Kaggle Medical Cost Personal Dataset (`insurance.csv`, 1,338 rows). Source/licensing noted in portfolio README; verify terms before redistribution.
 
-## Notes / limitations
-- This is an academic/portfolio project; see `portfolio/docs/limitations.md` for full limitations.
-- Original local working materials were kept locally but are excluded from GitHub to keep the repo clean.
+Kaggle Medical Cost Personal Dataset. The raw CSV is retained locally and is not present in the current committed tree.
+
+## Notes
+
+The dataset is small and observational; model performance should not be interpreted as a production pricing system. Original local working materials are preserved outside Git; the committed tree is intentionally limited to documentation and reproducible code.
 
 ## Author
+
 **Gopi Bellamkonda**
