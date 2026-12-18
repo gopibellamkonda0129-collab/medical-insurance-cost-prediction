@@ -1,0 +1,158 @@
+{
+  "shape": [
+    1338,
+    7
+  ],
+  "columns": [
+    "age",
+    "sex",
+    "bmi",
+    "children",
+    "smoker",
+    "region",
+    "charges"
+  ],
+  "dtypes": {
+    "age": "int64",
+    "sex": "str",
+    "bmi": "float64",
+    "children": "int64",
+    "smoker": "str",
+    "region": "str",
+    "charges": "float64"
+  },
+  "missing": {
+    "age": 0,
+    "sex": 0,
+    "bmi": 0,
+    "children": 0,
+    "smoker": 0,
+    "region": 0,
+    "charges": 0
+  },
+  "duplicates": 1,
+  "describe": {
+    "age": {
+      "count": 1338.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 39.20702541106129,
+      "std": 14.049960379216154,
+      "min": 18.0,
+      "25%": 27.0,
+      "50%": 39.0,
+      "75%": 51.0,
+      "max": 64.0
+    },
+    "sex": {
+      "count": 1338,
+      "unique": 2,
+      "top": "male",
+      "freq": 676,
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "25%": NaN,
+      "50%": NaN,
+      "75%": NaN,
+      "max": NaN
+    },
+    "bmi": {
+      "count": 1338.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 30.66339686098655,
+      "std": 6.098186911679014,
+      "min": 15.96,
+      "25%": 26.29625,
+      "50%": 30.4,
+      "75%": 34.69375,
+      "max": 53.13
+    },
+    "children": {
+      "count": 1338.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 1.0949177877429,
+      "std": 1.205492739781914,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 2.0,
+      "max": 5.0
+    },
+    "smoker": {
+      "count": 1338,
+      "unique": 2,
+      "top": "no",
+      "freq": 1064,
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "25%": NaN,
+      "50%": NaN,
+      "75%": NaN,
+      "max": NaN
+    },
+    "region": {
+      "count": 1338,
+      "unique": 4,
+      "top": "southeast",
+      "freq": 364,
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "25%": NaN,
+      "50%": NaN,
+      "75%": NaN,
+      "max": NaN
+    },
+    "charges": {
+      "count": 1338.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 13270.422265141257,
+      "std": 12110.011236694001,
+      "min": 1121.8739,
+      "25%": 4740.28715,
+      "50%": 9382.033,
+      "75%": 16639.912515,
+      "max": 63770.42801
+    }
+  },
+  "results": [
+    {
+      "model": "Baseline (mean)",
+      "MAE": 9593.33846086229,
+      "RMSE": 12465.610441715768,
+      "R2": -0.0009192486886582252
+    },
+    {
+      "model": "Linear Regression",
+      "MAE": 4181.194473753659,
+      "RMSE": 5796.284659276275,
+      "R2": 0.7835929767120722
+    },
+    {
+      "model": "Ridge Regression",
+      "MAE": 4193.585298299826,
+      "RMSE": 5800.434215796179,
+      "R2": 0.7832830144988214
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 2560.226692210955,
+      "RMSE": 4601.818203390907,
+      "R2": 0.8635948224917893
+    }
+  ],
+  "best_model": "Random Forest",
+  "test_size": 0.2,
+  "random_state": 42,
+  "n_train": 1070,
+  "n_test": 268
+}
